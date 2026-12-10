@@ -103,32 +103,6 @@ body:has(.bot-page) tirrenia-header .mobile-drawer .language-holder { position: 
   font: 700 0.78rem/1 var(--bot-sans);
 }
 .bot-chat__header button:disabled { cursor: default; opacity: 0.45; }
-.bot-chat__header .bot-chat__game-exit {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 44px;
-  padding: 0 10px;
-  color: var(--bot-muted);
-}
-.bot-chat__game-exit span { font-size: 1.3rem; font-weight: 400; }
-.bot-chat__header .bot-chat__game-exit:hover { color: var(--bot-red); }
-.bot-chat__game-score {
-  margin-top: 10px;
-  border-top: 1px solid rgba(15,93,132,0.16);
-}
-.bot-chat__game-score button {
-  min-height: 44px;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: var(--bot-blue-deep);
-  cursor: pointer;
-  font: 700 0.8rem/1.2 var(--bot-sans);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.bot-chat__game-score button:disabled { cursor: default; opacity: 0.45; }
 .bot-chat__mobile-close,
 .bot-chat__mobile-options,
 .bot-chat__send-icon { display: none; }

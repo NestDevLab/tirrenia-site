@@ -1,0 +1,18 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+4:I[7209,["622","static/chunks/622-628e7bbc36f94f74.js","345","static/chunks/app/not-found-d3fc7f418e41706a.js"],"default"]
+5:I[6239,["622","static/chunks/622-628e7bbc36f94f74.js","361","static/chunks/361-c79642fba18f63b5.js","128","static/chunks/128-2b85d5eb12b09fa7.js","673","static/chunks/673-e6c1145c83472957.js","732","static/chunks/app/links/page-ab106d26af3c9789.js"],"LinksPage"]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+:HL["/_next/static/css/37cf6f9c5dba21ed.css","style"]
+:HL["/_next/static/css/1ef34b924b7034a6.css","style"]
+0:{"P":null,"b":"qRWcGII12qZ8DnNnEg8KL","p":"","c":["","links",""],"i":false,"f":[[["",{"children":["links",{"children":["__PAGE__",{}]},"$undefined","$undefined",true]}],["",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L4",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["links",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/37cf6f9c5dba21ed.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/1ef34b924b7034a6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","link",null,{"rel":"stylesheet","href":"/assets/tirrenia-next/editorial.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/tirrenia-next/reference-ui.css"}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L5",null,{}],null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+9:{"metadata":[["$","title","0",{"children":"Tirrenia · Links"}],["$","meta","1",{"name":"description","content":"Tirrenia Deli Bar · Haarlem · Instagram, menu, reviews, Club & more."}],["$","link","2",{"rel":"canonical","href":"https://www.tirrenia.eu/links/"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"

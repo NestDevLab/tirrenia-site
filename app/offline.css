@@ -1,0 +1,7 @@
+/* Use system colors offline; brand assets are supplied by the palette package. */
+:root { color-scheme: light dark; }
+body { margin: 0; background: Canvas; color: CanvasText; font: 1.1rem/1.6 system-ui, sans-serif; }
+main { max-width: 38rem; margin: 8vh auto; padding: 24px; }
+h1 { font-size: 2.5rem; line-height: 1.15; }
+a { display: inline-block; min-height: 44px; padding-block: 12px; color: LinkText; }
+:focus-visible { outline: 3px solid Highlight; outline-offset: 4px; }
