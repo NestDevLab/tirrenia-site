@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8">
+<title>Tirrenia</title>
+<link rel="canonical" href="https://www.tirrenia.eu/nl/tirrenia-future-and-community-haarlem/">
+<script>
+const params = new URLSearchParams(location.search);
+const requested = params.get('lang');
+const preferred = (navigator.language || 'nl').split('-')[0];
+const valid = code => ['nl','it','en'].includes(code);
+const lang = valid(requested) ? requested : valid(preferred) ? preferred : 'en';
+params.delete('lang');
+const target = new URL('/' + lang + '/tirrenia-future-and-community-haarlem/', location.origin);
+target.search = params.toString();
+target.hash = location.hash;
+location.replace(target.href);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/nl/tirrenia-future-and-community-haarlem/"></noscript>
+</head><body><a href="/nl/tirrenia-future-and-community-haarlem/">Tirrenia</a></body></html>
